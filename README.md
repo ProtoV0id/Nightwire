@@ -25,7 +25,30 @@ Download the available Nightwire `.deb` package for the Cardputer Zero from this
 nightwire-cardputerzero_0.1.2_all.deb
 ```
 
-For installation, testing guidance, and known limitations, read [BETA-TESTING.md](BETA-TESTING.md). The app targets the Linux-based **Cardputer Zero**, not the original ESP32 Cardputer or Cardputer ADV.
+The app targets the Linux-based **Cardputer Zero**, not the original ESP32 Cardputer or Cardputer ADV.
+
+## Install on the Cardputer Zero
+
+1. Download the beta `.deb` above to your Cardputer Zero, or transfer it from another computer.
+2. Open the Cardputer's terminal and change to the folder containing the package. For example, if it is in your Downloads folder:
+
+   ```sh
+   cd ~/Downloads
+   ```
+
+   If a SHA-256 checksum was supplied with the build, compare it with the output of `sha256sum nightwire-cardputerzero_0.1.2_all.deb` before installing.
+
+3. Install the package:
+
+   ```sh
+   sudo apt install ./nightwire-cardputerzero_0.1.2_all.deb
+   ```
+
+   Enter your Cardputer's password if prompted. APT may need network access to download missing dependencies. If the package is in a different folder, run the command from that folder instead.
+
+4. Open the application wheel and select **Nightwire**. If it does not appear immediately, restart the launcher or reboot the Cardputer.
+
+For testing guidance and known limitations, read [BETA-TESTING.md](BETA-TESTING.md).
 
 ## About the project
 
